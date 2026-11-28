@@ -8305,3 +8305,9 @@ https://elpais.com/ciencia/2026-11-27/rebelion-cientifica-tras-el-anuncio-de-un-
 El CEO de ARM, René Haas, ha ampliado su contrato hasta 2033. Además, cuando la prórroga entre en vigor el 1 de diciembre, se convertirá en vicepresidente de SoftBank Group, escalando en responsabilidades en el gigante de inversión japonés …
 https://www.muycomputerpro.com/2026/11/28/el-ceo-de-arm-amplia-contrato-y-responsabilidades-tras-el-descarte-como-ceo-de-nvidia
 🗓️ 2026-11-28 • 🏷️ muycomputerpro.com
+
+### 2026-11-28T20:45:20.008Z
+📰 Las 10 estrellas de cine más grandes de todos los tiempos según &#8216;Variety&#8217;
+Variety publicó una lista con las 100 estrellas de cine más grandes de todos los tiempos y de inmediato causó polémica. No solo porque la extensa selección parece muy distinta a la que haría cualquier fanático del séptimo arte. También, por…
+https://hipertextual.com/cine-television/las-10-estrellas-de-cine-mas-grandes-de-todos-los-tiempos-segun-variety/
+🗓️ 2026-11-28 • 🏷️ hipertextual.com
