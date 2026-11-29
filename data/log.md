@@ -7576,3 +7576,19 @@ https://www.muycomputerpro.com/2026/11/28/el-ceo-de-arm-amplia-contrato-y-respon
 🗓️ 2026-11-28 • 🏷️ muycomputerpro.com
 
 ---
+## 2026-11-29
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 Razer Huntsman V3 Tenkeyless 8KHz con interruptores ópticos analógicos: análisis completo
+Hace unos meses tuve la oportunidad de analizar el Razer Huntsman V3 HE Magnetic Tenkeyless, un teclado al 75% que utilizaba interruptores magnéticos y que destacaba por su alto nivel de prestaciones, y de personalización. Durante las dos ú…
+https://www.muycomputer.com/2026/11/29/razer-huntsman-v3-tenkeyless-8khz-con-interruptores-opticos-analogicos-analisis-completo/
+🗓️ 2026-11-29 • 🏷️ muycomputer.com
+
+---
