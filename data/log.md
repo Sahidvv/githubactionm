@@ -7592,3 +7592,19 @@ https://www.muycomputer.com/2026/11/29/razer-huntsman-v3-tenkeyless-8khz-con-int
 🗓️ 2026-11-29 • 🏷️ muycomputer.com
 
 ---
+## 2026-11-30
+
+**English word:** *trade-off* — a balance between two desirable but incompatible features  
+_Eg:_ We chose speed over accuracy as a trade-off.
+
+**AI tip:** Guarda ejemplos buenos en un archivo y reutilízalos como *few-shots* para tareas similares.
+
+**Coding prompt:** Implementa un *debounce* y *throttle* puros en JavaScript.
+
+**Tech news:**
+📰 Cómo buscar la contraseña Wi-Fi en Windows 10 o Windows 11
+Son tantas las contraseñas a recordar para la gran cantidad de servicios informáticos que usamos que no es difícil olvidar incluso las más importantes, como las de nuestra red inalámbrica. Afortunadamente, es sencillo buscar y encontrar la …
+https://www.muycomputer.com/2026/11/30/como-buscar-la-contrasena-wi-fi-en-windows-10-o-windows-11/
+🗓️ 2026-11-30 • 🏷️ muycomputer.com
+
+---
