@@ -7608,3 +7608,19 @@ https://www.muycomputer.com/2026/11/30/como-buscar-la-contrasena-wi-fi-en-window
 🗓️ 2026-11-30 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-01
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8
+Ya no es un secreto que Motorola trabaja en un nuevo plegable para competir con el iPhone Duo y el Samsung Galaxy Z Fold 8, y que se llamaría Razr Flex. El dispositivo ha protagonizado múltiples filtraciones en el último tiempo, y ahora han…
+https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/
+🗓️ 2026-11-30 • 🏷️ hipertextual.com
+
+---

@@ -8329,3 +8329,9 @@ https://www.muycomputer.com/2026/11/29/los-mejores-contenidos-de-la-semana-en-mu
 Son tantas las contraseñas a recordar para la gran cantidad de servicios informáticos que usamos que no es difícil olvidar incluso las más importantes, como las de nuestra red inalámbrica. Afortunadamente, es sencillo buscar y encontrar la …
 https://www.muycomputer.com/2026/11/30/como-buscar-la-contrasena-wi-fi-en-windows-10-o-windows-11/
 🗓️ 2026-11-30 • 🏷️ muycomputer.com
+
+### 2026-12-01T03:34:43.807Z
+📰 El Motorola Razr Flex se deja ver en fotos reales: así es el próximo rival del iPhone Duo y el Galaxy Z Fold 8
+Ya no es un secreto que Motorola trabaja en un nuevo plegable para competir con el iPhone Duo y el Samsung Galaxy Z Fold 8, y que se llamaría Razr Flex. El dispositivo ha protagonizado múltiples filtraciones en el último tiempo, y ahora han…
+https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/
+🗓️ 2026-11-30 • 🏷️ hipertextual.com
