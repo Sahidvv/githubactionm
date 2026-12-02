@@ -8335,3 +8335,9 @@ https://www.muycomputer.com/2026/11/30/como-buscar-la-contrasena-wi-fi-en-window
 Ya no es un secreto que Motorola trabaja en un nuevo plegable para competir con el iPhone Duo y el Samsung Galaxy Z Fold 8, y que se llamaría Razr Flex. El dispositivo ha protagonizado múltiples filtraciones en el último tiempo, y ahora han…
 https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/
 🗓️ 2026-11-30 • 🏷️ hipertextual.com
+
+### 2026-12-02T11:35:44.019Z
+📰 Superinteligencia artificial, a debate desde el punto de vista de la ingeniería
+El pasado verano el mundo se sorprendió cuando importantes empleados de los mayores laboratorios de IA hicieron público un debate que ha estado sobre la mesa de análisis desde que hace décadas comenzaron a desarrollarse estas tecnologías. T…
+https://www.muycomputerpro.com/2026/12/02/superinteligencia-artificial-a-debate-desde-el-punto-de-vista-de-la-ingenieria
+🗓️ 2026-12-02 • 🏷️ muycomputerpro.com

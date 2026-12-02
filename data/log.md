@@ -7624,3 +7624,19 @@ https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/
 🗓️ 2026-11-30 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-02
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 Superinteligencia artificial, a debate desde el punto de vista de la ingeniería
+El pasado verano el mundo se sorprendió cuando importantes empleados de los mayores laboratorios de IA hicieron público un debate que ha estado sobre la mesa de análisis desde que hace décadas comenzaron a desarrollarse estas tecnologías. T…
+https://www.muycomputerpro.com/2026/12/02/superinteligencia-artificial-a-debate-desde-el-punto-de-vista-de-la-ingenieria
+🗓️ 2026-12-02 • 🏷️ muycomputerpro.com
+
+---
