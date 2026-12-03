@@ -8341,3 +8341,9 @@ https://hipertextual.com/mobile/fotos-reales-motorola-razr-flex/
 El pasado verano el mundo se sorprendió cuando importantes empleados de los mayores laboratorios de IA hicieron público un debate que ha estado sobre la mesa de análisis desde que hace décadas comenzaron a desarrollarse estas tecnologías. T…
 https://www.muycomputerpro.com/2026/12/02/superinteligencia-artificial-a-debate-desde-el-punto-de-vista-de-la-ingenieria
 🗓️ 2026-12-02 • 🏷️ muycomputerpro.com
+
+### 2026-12-03T15:38:47.109Z
+📰 Más problemas para el iPhone Duo: los fallos de pantalla no cesan y las piezas de reparación escasean
+Los problemas de pantalla del iPhone Duo no cesan y las piezas de reparación disponibles en las Apple Store están escaseando. Así lo sostiene el más reciente reporte de Mark Gurman, de Bloomberg. Según se publica, la situación está generand…
+https://hipertextual.com/apple/mas-problemas-pantalla-iphone-duo-escasez-repuestos/
+🗓️ 2026-12-03 • 🏷️ hipertextual.com

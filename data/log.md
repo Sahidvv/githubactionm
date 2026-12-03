@@ -7640,3 +7640,19 @@ https://www.muycomputerpro.com/2026/12/02/superinteligencia-artificial-a-debate-
 🗓️ 2026-12-02 • 🏷️ muycomputerpro.com
 
 ---
+## 2026-12-03
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 Más problemas para el iPhone Duo: los fallos de pantalla no cesan y las piezas de reparación escasean
+Los problemas de pantalla del iPhone Duo no cesan y las piezas de reparación disponibles en las Apple Store están escaseando. Así lo sostiene el más reciente reporte de Mark Gurman, de Bloomberg. Según se publica, la situación está generand…
+https://hipertextual.com/apple/mas-problemas-pantalla-iphone-duo-escasez-repuestos/
+🗓️ 2026-12-03 • 🏷️ hipertextual.com
+
+---
