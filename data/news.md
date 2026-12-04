@@ -8347,3 +8347,9 @@ https://www.muycomputerpro.com/2026/12/02/superinteligencia-artificial-a-debate-
 Los problemas de pantalla del iPhone Duo no cesan y las piezas de reparación disponibles en las Apple Store están escaseando. Así lo sostiene el más reciente reporte de Mark Gurman, de Bloomberg. Según se publica, la situación está generand…
 https://hipertextual.com/apple/mas-problemas-pantalla-iphone-duo-escasez-repuestos/
 🗓️ 2026-12-03 • 🏷️ hipertextual.com
+
+### 2026-12-04T09:51:55.215Z
+📰 ¿Acabas de instalar Windows 11 Home? Estos son los primeros ajustes que deberías hacer
+Comprar una licencia, instalar Windows 11 Home y completar la activación puede parecer el final del proceso, pero en realidad es solo el comienzo. El sistema está preparado para funcionar desde el primer momento, aunque su configuración ini…
+https://www.muycomputer.com/2026/12/04/acabas-de-instalar-windows-11-home-estos-son-los-primeros-ajustes-que-deberias-hacer/
+🗓️ 2026-12-04 • 🏷️ muycomputer.com

@@ -7656,3 +7656,19 @@ https://hipertextual.com/apple/mas-problemas-pantalla-iphone-duo-escasez-repuest
 🗓️ 2026-12-03 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-04
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 ¿Acabas de instalar Windows 11 Home? Estos son los primeros ajustes que deberías hacer
+Comprar una licencia, instalar Windows 11 Home y completar la activación puede parecer el final del proceso, pero en realidad es solo el comienzo. El sistema está preparado para funcionar desde el primer momento, aunque su configuración ini…
+https://www.muycomputer.com/2026/12/04/acabas-de-instalar-windows-11-home-estos-son-los-primeros-ajustes-que-deberias-hacer/
+🗓️ 2026-12-04 • 🏷️ muycomputer.com
+
+---
