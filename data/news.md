@@ -8353,3 +8353,9 @@ https://hipertextual.com/apple/mas-problemas-pantalla-iphone-duo-escasez-repuest
 Comprar una licencia, instalar Windows 11 Home y completar la activación puede parecer el final del proceso, pero en realidad es solo el comienzo. El sistema está preparado para funcionar desde el primer momento, aunque su configuración ini…
 https://www.muycomputer.com/2026/12/04/acabas-de-instalar-windows-11-home-estos-son-los-primeros-ajustes-que-deberias-hacer/
 🗓️ 2026-12-04 • 🏷️ muycomputer.com
+
+### 2026-12-04T21:23:06.860Z
+📰 El descalabro del jefe de Nvidia desnuda a la tecnoligarquía de EEUU: “Has vendido a tu país”
+El interrogatorio en el Congreso rompe el relato de la Casa Blanca sobre el "tesoro nacional" de la IA y deja a la vista la dependencia de Washington de sus magnates tecnológicosJensen Huang admite que los chips de Nvidia entran "de contrab…
+https://www.eldiario.es/tecnologia/descalabro-jefe-nvidia-desnuda-tecnoligarquia-eeuu-has-vendido-pais_1_13716369.html
+🗓️ 2026-12-04 • 🏷️ eldiario.es
