@@ -8365,3 +8365,9 @@ https://www.eldiario.es/tecnologia/descalabro-jefe-nvidia-desnuda-tecnoligarquia
 Si buena parte del debate en torno a la ciberseguridad se ha centrado este año en lo que ha cambiado todo con la IA, para 2027 la conversación que dominará dentro del sector será lo que ocurre a medida que la IA y los agentes se integran en…
 https://www.muycomputerpro.com/2026/12/05/ocho-predicciones-de-ciberseguridad-para-2027-mas-agentes-pero-tambien-personas
 🗓️ 2026-12-05 • 🏷️ muycomputerpro.com
+
+### 2026-12-05T21:08:46.143Z
+📰 ‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo
+El ser querido de Rodrigo Sorogoyen se convirtió en uno de los grandes éxitos del cine español este año. Un punto importante en el año de La bola negra y Amarga Navidad. Por lo que este intenso drama psicológico, coescrito por el director j…
+https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/
+🗓️ 2026-12-05 • 🏷️ hipertextual.com
