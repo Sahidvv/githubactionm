@@ -7672,3 +7672,19 @@ https://www.muycomputer.com/2026/12/04/acabas-de-instalar-windows-11-home-estos-
 🗓️ 2026-12-04 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-05
+
+**English word:** *trade-off* — a balance between two desirable but incompatible features  
+_Eg:_ We chose speed over accuracy as a trade-off.
+
+**AI tip:** Guarda ejemplos buenos en un archivo y reutilízalos como *few-shots* para tareas similares.
+
+**Coding prompt:** Implementa un *debounce* y *throttle* puros en JavaScript.
+
+**Tech news:**
+📰 Ocho predicciones de ciberseguridad para 2027: más agentes, pero también personas
+Si buena parte del debate en torno a la ciberseguridad se ha centrado este año en lo que ha cambiado todo con la IA, para 2027 la conversación que dominará dentro del sector será lo que ocurre a medida que la IA y los agentes se integran en…
+https://www.muycomputerpro.com/2026/12/05/ocho-predicciones-de-ciberseguridad-para-2027-mas-agentes-pero-tambien-personas
+🗓️ 2026-12-05 • 🏷️ muycomputerpro.com
+
+---

@@ -8359,3 +8359,9 @@ https://www.muycomputer.com/2026/12/04/acabas-de-instalar-windows-11-home-estos-
 El interrogatorio en el Congreso rompe el relato de la Casa Blanca sobre el "tesoro nacional" de la IA y deja a la vista la dependencia de Washington de sus magnates tecnológicosJensen Huang admite que los chips de Nvidia entran "de contrab…
 https://www.eldiario.es/tecnologia/descalabro-jefe-nvidia-desnuda-tecnoligarquia-eeuu-has-vendido-pais_1_13716369.html
 🗓️ 2026-12-04 • 🏷️ eldiario.es
+
+### 2026-12-05T08:49:13.409Z
+📰 Ocho predicciones de ciberseguridad para 2027: más agentes, pero también personas
+Si buena parte del debate en torno a la ciberseguridad se ha centrado este año en lo que ha cambiado todo con la IA, para 2027 la conversación que dominará dentro del sector será lo que ocurre a medida que la IA y los agentes se integran en…
+https://www.muycomputerpro.com/2026/12/05/ocho-predicciones-de-ciberseguridad-para-2027-mas-agentes-pero-tambien-personas
+🗓️ 2026-12-05 • 🏷️ muycomputerpro.com
