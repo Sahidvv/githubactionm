@@ -8371,3 +8371,9 @@ https://www.muycomputerpro.com/2026/12/05/ocho-predicciones-de-ciberseguridad-pa
 El ser querido de Rodrigo Sorogoyen se convirtió en uno de los grandes éxitos del cine español este año. Un punto importante en el año de La bola negra y Amarga Navidad. Por lo que este intenso drama psicológico, coescrito por el director j…
 https://hipertextual.com/cine-television/el-ser-querido-ya-llego-a-streaming-y-te-decimos-en-que-plataforma-la-puedes-ver-ahora-mismo/
 🗓️ 2026-12-05 • 🏷️ hipertextual.com
+
+### 2026-12-06T08:34:49.499Z
+📰 Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla
+Este año, Hugh Jackman protagonizó una rarísima película de acción que pasó desapercibida entre los múltiples estrenos taquilleros. Pero que no solo es una de las más peculiares del año en premisa y enfoque sobre la violencia. También convi…
+https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/
+🗓️ 2026-12-05 • 🏷️ hipertextual.com

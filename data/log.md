@@ -7688,3 +7688,19 @@ https://www.muycomputerpro.com/2026/12/05/ocho-predicciones-de-ciberseguridad-pa
 🗓️ 2026-12-05 • 🏷️ muycomputerpro.com
 
 ---
+## 2026-12-06
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 Esta rarísima película de acción con Hugh Jackman ya llegó a Movistar+ y te contamos por qué deberías verla
+Este año, Hugh Jackman protagonizó una rarísima película de acción que pasó desapercibida entre los múltiples estrenos taquilleros. Pero que no solo es una de las más peculiares del año en premisa y enfoque sobre la violencia. También convi…
+https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hugh-jackman-ya-llego-a-movistar-y-te-contamos-por-que-deberias-verla/
+🗓️ 2026-12-05 • 🏷️ hipertextual.com
+
+---
