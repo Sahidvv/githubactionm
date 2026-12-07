@@ -7704,3 +7704,19 @@ https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hu
 🗓️ 2026-12-05 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-07
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 ¿A qué hora se estrena &#8216;Solo asesinatos en el edificio&#8217; temporada 6?
+La exitosa comedia ganadora del Emmy, Solo asesinatos en el edificio, está de vuelta con el estreno de su temporada 6. Además, por primera vez, el querido trío de investigadores aficionados abandona Nueva York para embarcarse en una nueva a…
+https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-en-el-edificio-temporada-6/
+🗓️ 2026-12-07 • 🏷️ hipertextual.com
+
+---

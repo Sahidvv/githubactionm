@@ -8383,3 +8383,9 @@ https://hipertextual.com/cine-television/esta-rarisima-pelicula-de-accion-con-hu
 Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: GTA VI: posibles requisitos en PC y cinco cosas que…
 https://www.muycomputer.com/2026/12/06/los-mejores-contenidos-de-la-semana-en-muycomputer-dli/
 🗓️ 2026-12-06 • 🏷️ muycomputer.com
+
+### 2026-12-07T09:29:44.071Z
+📰 ¿A qué hora se estrena &#8216;Solo asesinatos en el edificio&#8217; temporada 6?
+La exitosa comedia ganadora del Emmy, Solo asesinatos en el edificio, está de vuelta con el estreno de su temporada 6. Además, por primera vez, el querido trío de investigadores aficionados abandona Nueva York para embarcarse en una nueva a…
+https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-en-el-edificio-temporada-6/
+🗓️ 2026-12-07 • 🏷️ hipertextual.com
