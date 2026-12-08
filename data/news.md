@@ -8395,3 +8395,9 @@ https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-e
 Durante años, las redes sociales han confiado en buena medida en la fecha de nacimiento que los usuarios introducen al registrarse. Un sistema sencillo, pero también bastante fácil de esquivar para quienes quieren acceder a contenidos o fun…
 https://www.muycomputer.com/2026/12/07/reddit-quiere-saber-tu-edad-aunque-nunca-se-la-hayas-dicho/
 🗓️ 2026-12-07 • 🏷️ muycomputer.com
+
+### 2026-12-08T23:55:24.169Z
+📰 AbueloOS, cuando la tecnología se adapta a nuestros mayores
+Cada nueva generación de smartphones llega acompañada de un buen número de avances tecnológicos, nuevas funcionalidades y posibilidades de uso que, en muchas ocasiones, también incrementan la complejidad de estos dispositivos. Y, como ya he…
+https://www.muycomputer.com/2026/12/08/abueloos-cuando-la-tecnologia-se-adapta-a-nuestros-mayores/
+🗓️ 2026-12-08 • 🏷️ muycomputer.com
