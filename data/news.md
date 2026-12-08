@@ -8389,3 +8389,9 @@ https://www.muycomputer.com/2026/12/06/los-mejores-contenidos-de-la-semana-en-mu
 La exitosa comedia ganadora del Emmy, Solo asesinatos en el edificio, está de vuelta con el estreno de su temporada 6. Además, por primera vez, el querido trío de investigadores aficionados abandona Nueva York para embarcarse en una nueva a…
 https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-en-el-edificio-temporada-6/
 🗓️ 2026-12-07 • 🏷️ hipertextual.com
+
+### 2026-12-08T02:47:51.689Z
+📰 Reddit quiere saber tu edad, aunque nunca se la hayas dicho
+Durante años, las redes sociales han confiado en buena medida en la fecha de nacimiento que los usuarios introducen al registrarse. Un sistema sencillo, pero también bastante fácil de esquivar para quienes quieren acceder a contenidos o fun…
+https://www.muycomputer.com/2026/12/07/reddit-quiere-saber-tu-edad-aunque-nunca-se-la-hayas-dicho/
+🗓️ 2026-12-07 • 🏷️ muycomputer.com

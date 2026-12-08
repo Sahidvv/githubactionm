@@ -7720,3 +7720,19 @@ https://hipertextual.com/cine-television/a-que-hora-se-estrena-solo-asesinatos-e
 🗓️ 2026-12-07 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-08
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 Reddit quiere saber tu edad, aunque nunca se la hayas dicho
+Durante años, las redes sociales han confiado en buena medida en la fecha de nacimiento que los usuarios introducen al registrarse. Un sistema sencillo, pero también bastante fácil de esquivar para quienes quieren acceder a contenidos o fun…
+https://www.muycomputer.com/2026/12/07/reddit-quiere-saber-tu-edad-aunque-nunca-se-la-hayas-dicho/
+🗓️ 2026-12-07 • 🏷️ muycomputer.com
+
+---
