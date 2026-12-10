@@ -8401,3 +8401,9 @@ https://www.muycomputer.com/2026/12/07/reddit-quiere-saber-tu-edad-aunque-nunca-
 Cada nueva generación de smartphones llega acompañada de un buen número de avances tecnológicos, nuevas funcionalidades y posibilidades de uso que, en muchas ocasiones, también incrementan la complejidad de estos dispositivos. Y, como ya he…
 https://www.muycomputer.com/2026/12/08/abueloos-cuando-la-tecnologia-se-adapta-a-nuestros-mayores/
 🗓️ 2026-12-08 • 🏷️ muycomputer.com
+
+### 2026-12-10T03:56:49.843Z
+📰 ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone
+El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikT…
+https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/
+🗓️ 2026-12-09 • 🏷️ hipertextual.com

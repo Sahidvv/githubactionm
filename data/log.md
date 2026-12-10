@@ -7736,3 +7736,19 @@ https://www.muycomputer.com/2026/12/07/reddit-quiere-saber-tu-edad-aunque-nunca-
 🗓️ 2026-12-07 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-10
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone
+El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikT…
+https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/
+🗓️ 2026-12-09 • 🏷️ hipertextual.com
+
+---
