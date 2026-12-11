@@ -8407,3 +8407,9 @@ https://www.muycomputer.com/2026/12/08/abueloos-cuando-la-tecnologia-se-adapta-a
 El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikT…
 https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/
 🗓️ 2026-12-09 • 🏷️ hipertextual.com
+
+### 2026-12-11T06:24:44.414Z
+📰 Qué ha cambiado en Australia tras un año del veto de redes sociales a los menores de 16 años: "En la práctica, se lo saltan"
+El Gobierno australiano defiende que el acoso escolar y sexual han disminuido tras la prohibición, pero las encuestas muestran que el 86% de los menores sigue teniendo cuenta en las plataformasLa UE prohibirá el acceso de menores de 13 años…
+https://www.eldiario.es/tecnologia/cambiado-australia-ano-veto-redes-sociales-menores-16-anos-practica-saltan_1_13727639.html
+🗓️ 2026-12-10 • 🏷️ eldiario.es
