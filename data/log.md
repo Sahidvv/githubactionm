@@ -7768,3 +7768,19 @@ https://www.eldiario.es/tecnologia/cambiado-australia-ano-veto-redes-sociales-me
 🗓️ 2026-12-10 • 🏷️ eldiario.es
 
 ---
+## 2026-12-12
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad
+Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?
+https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html
+🗓️ 2026-12-12 • 🏷️ elpais.com
+
+---

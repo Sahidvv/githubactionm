@@ -8413,3 +8413,9 @@ https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-e
 El Gobierno australiano defiende que el acoso escolar y sexual han disminuido tras la prohibición, pero las encuestas muestran que el 86% de los menores sigue teniendo cuenta en las plataformasLa UE prohibirá el acceso de menores de 13 años…
 https://www.eldiario.es/tecnologia/cambiado-australia-ano-veto-redes-sociales-menores-16-anos-practica-saltan_1_13727639.html
 🗓️ 2026-12-10 • 🏷️ eldiario.es
+
+### 2026-12-12T06:22:12.744Z
+📰 Etiquetas inteligentes: cómo funcionan los localizadores Bluetooth y qué riesgos tienen para la privacidad
+Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?
+https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html
+🗓️ 2026-12-12 • 🏷️ elpais.com
