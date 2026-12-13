@@ -8419,3 +8419,9 @@ https://www.eldiario.es/tecnologia/cambiado-australia-ano-veto-redes-sociales-me
 Las etiquetas inteligentes permiten localizar objetos perdidos desde el móvil. Pero, ¿cómo saben dónde están si no tienen GPS? ¿Quién puede acceder a esa información?
 https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-como-funcionan-los-localizadores-bluetooth-y-que-riesgos-tienen-para-la-privacidad.html
 🗓️ 2026-12-12 • 🏷️ elpais.com
+
+### 2026-12-13T05:03:32.278Z
+📰 Las peores actuaciones del año 2026
+Hablar sobre las peores actuaciones del año 2026 es analizar dos cosas en paralelo. Por un lado, la variedad y riqueza cinematográfica de un año en que hubo de todo para todos los gustos. De grandes éxitos comerciales como Spider-Man: Brand…
+https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/
+🗓️ 2026-12-12 • 🏷️ hipertextual.com

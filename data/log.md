@@ -7784,3 +7784,19 @@ https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-co
 🗓️ 2026-12-12 • 🏷️ elpais.com
 
 ---
+## 2026-12-13
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 Las peores actuaciones del año 2026
+Hablar sobre las peores actuaciones del año 2026 es analizar dos cosas en paralelo. Por un lado, la variedad y riqueza cinematográfica de un año en que hubo de todo para todos los gustos. De grandes éxitos comerciales como Spider-Man: Brand…
+https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/
+🗓️ 2026-12-12 • 🏷️ hipertextual.com
+
+---
