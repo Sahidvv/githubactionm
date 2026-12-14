@@ -8425,3 +8425,9 @@ https://elpais.com/tecnologia/tu-tecnologia/2026-12-12/etiquetas-inteligentes-co
 Hablar sobre las peores actuaciones del año 2026 es analizar dos cosas en paralelo. Por un lado, la variedad y riqueza cinematográfica de un año en que hubo de todo para todos los gustos. De grandes éxitos comerciales como Spider-Man: Brand…
 https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/
 🗓️ 2026-12-12 • 🏷️ hipertextual.com
+
+### 2026-12-14T04:07:48.614Z
+📰 Los mejores contenidos de la semana en MuyComputer (DLII)
+Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Cómo usar la memoria virtual para superar la crisis…
+https://www.muycomputer.com/2026/12/13/los-mejores-contenidos-de-la-semana-en-muycomputer-dlii/
+🗓️ 2026-12-13 • 🏷️ muycomputer.com

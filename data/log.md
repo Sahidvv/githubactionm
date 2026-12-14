@@ -7800,3 +7800,19 @@ https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/
 🗓️ 2026-12-12 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-14
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 Los mejores contenidos de la semana en MuyComputer (DLII)
+Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Cómo usar la memoria virtual para superar la crisis…
+https://www.muycomputer.com/2026/12/13/los-mejores-contenidos-de-la-semana-en-muycomputer-dlii/
+🗓️ 2026-12-13 • 🏷️ muycomputer.com
+
+---
