@@ -8431,3 +8431,9 @@ https://hipertextual.com/cine-television/las-peores-actuaciones-del-ano-2026/
 Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Cómo usar la memoria virtual para superar la crisis…
 https://www.muycomputer.com/2026/12/13/los-mejores-contenidos-de-la-semana-en-muycomputer-dlii/
 🗓️ 2026-12-13 • 🏷️ muycomputer.com
+
+### 2026-12-15T10:34:46.046Z
+📰 Timekettle anuncia AI Memory+ para su gama de dispositivos de traducción
+Los traductores automáticos han evolucionado considerablemente durante los últimos años. Herramientas como Google Translate y los dispositivos de traducción simultánea permiten comunicarnos en diferentes idiomas con una facilidad que hasta …
+https://www.muycomputer.com/2026/12/15/timekettle-ai-memory-dispositivos-traduccion/
+🗓️ 2026-12-15 • 🏷️ muycomputer.com

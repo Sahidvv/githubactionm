@@ -7816,3 +7816,19 @@ https://www.muycomputer.com/2026/12/13/los-mejores-contenidos-de-la-semana-en-mu
 🗓️ 2026-12-13 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-15
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 Timekettle anuncia AI Memory+ para su gama de dispositivos de traducción
+Los traductores automáticos han evolucionado considerablemente durante los últimos años. Herramientas como Google Translate y los dispositivos de traducción simultánea permiten comunicarnos en diferentes idiomas con una facilidad que hasta …
+https://www.muycomputer.com/2026/12/15/timekettle-ai-memory-dispositivos-traduccion/
+🗓️ 2026-12-15 • 🏷️ muycomputer.com
+
+---
