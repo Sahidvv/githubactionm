@@ -8443,3 +8443,9 @@ https://www.muycomputer.com/2026/12/15/timekettle-ai-memory-dispositivos-traducc
 Fans de Marvel, reuníos. Siete largos años después de Endgame, los Vengadores están de vuelta con el estreno de Avengers: Doomsday. La esperada quinta entrega de los Héroes Más Poderosos Del Planeta aterriza en los cines de todo el mundo co…
 https://hipertextual.com/cine-television/avengers-doomsday-critica/
 🗓️ 2026-12-15 • 🏷️ hipertextual.com
+
+### 2026-12-16T21:31:55.349Z
+📰 Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast
+Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta característica añade música, efectos de s…
+https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/
+🗓️ 2026-12-16 • 🏷️ hipertextual.com
