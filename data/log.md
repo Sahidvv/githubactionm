@@ -7832,3 +7832,19 @@ https://www.muycomputer.com/2026/12/15/timekettle-ai-memory-dispositivos-traducc
 🗓️ 2026-12-15 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-16
+
+**English word:** *trade-off* — a balance between two desirable but incompatible features  
+_Eg:_ We chose speed over accuracy as a trade-off.
+
+**AI tip:** Guarda ejemplos buenos en un archivo y reutilízalos como *few-shots* para tareas similares.
+
+**Coding prompt:** Implementa un *debounce* y *throttle* puros en JavaScript.
+
+**Tech news:**
+📰 &#8216;Avengers: Doomsday&#8217; (★★★☆☆): al caos de Marvel le pueden las prisas pero Chris Evans salva el regreso de los Vengadores
+Fans de Marvel, reuníos. Siete largos años después de Endgame, los Vengadores están de vuelta con el estreno de Avengers: Doomsday. La esperada quinta entrega de los Héroes Más Poderosos Del Planeta aterriza en los cines de todo el mundo co…
+https://hipertextual.com/cine-television/avengers-doomsday-critica/
+🗓️ 2026-12-15 • 🏷️ hipertextual.com
+
+---
