@@ -8455,3 +8455,9 @@ https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumene
 SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios procesadores adaptados a sus necesidades. Aunque el proyecto t…
 https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/
 🗓️ 2026-12-16 • 🏷️ hipertextual.com
+
+### 2026-12-17T18:13:17.193Z
+📰 Roban documentos de identidad y fotografías de los usuarios de Booking en otro ciberataque
+La plataforma responsabiliza de la brecha a un proveedor externo de verificación de identidad, aunque se niega a revelar cuál, así como el número de afectadosQué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si …
+https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuarios-booking-ciberataque_1_13744827.html
+🗓️ 2026-12-17 • 🏷️ eldiario.es
