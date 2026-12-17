@@ -8449,3 +8449,9 @@ https://hipertextual.com/cine-television/avengers-doomsday-critica/
 Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos, esta característica añade música, efectos de s…
 https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/
 🗓️ 2026-12-16 • 🏷️ hipertextual.com
+
+### 2026-12-17T06:54:04.717Z
+📰 SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo
+SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios procesadores adaptados a sus necesidades. Aunque el proyecto t…
+https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/
+🗓️ 2026-12-16 • 🏷️ hipertextual.com

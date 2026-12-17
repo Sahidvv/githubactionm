@@ -7848,3 +7848,19 @@ https://hipertextual.com/cine-television/avengers-doomsday-critica/
 🗓️ 2026-12-15 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-17
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo
+SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios procesadores adaptados a sus necesidades. Aunque el proyecto t…
+https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/
+🗓️ 2026-12-16 • 🏷️ hipertextual.com
+
+---
