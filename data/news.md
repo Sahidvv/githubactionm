@@ -8461,3 +8461,9 @@ https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artifi
 La plataforma responsabiliza de la brecha a un proveedor externo de verificación de identidad, aunque se niega a revelar cuál, así como el número de afectadosQué se sabe del ciberataque a Redsys: por qué no se comunicó antes, cómo saber si …
 https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuarios-booking-ciberataque_1_13744827.html
 🗓️ 2026-12-17 • 🏷️ eldiario.es
+
+### 2026-12-17T22:40:09.916Z
+📰 Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien»
+Los rumores sobre la PlayStation 6 o PS6 llevan un par de años en circulación, alimentados por algún que otro comentario esporádico de Sony respecto de su desarrollo. La compañía japonesa se ha mantenido cauta respecto de revelar demasiado …
+https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/
+🗓️ 2026-12-17 • 🏷️ hipertextual.com
