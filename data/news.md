@@ -8473,3 +8473,9 @@ https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/
 Por muy extensos que sean los catálogos de los servicios de música en streaming, siempre hay grabaciones que se escapan de ellos. Versiones alternativas de nuestras canciones favoritas, conciertos, maquetas, discos descatalogados o incluso …
 https://www.muycomputer.com/2026/12/17/spotify-tiende-un-puente-entre-el-mp3-y-el-streaming/
 🗓️ 2026-12-17 • 🏷️ muycomputer.com
+
+### 2026-12-18T17:59:04.732Z
+📰 ¿Tiene &#8216;Dune: Parte 3&#8217; escena post-créditos?
+Por fin se ha estrenado en cines Dune: Parte 3. La saga de Denis Villeneuve ha llegado a su tercera entrega, que adapta el segundo libro de la franquicia escrita por Frank Herbert: El Mesías de Dune. Pero los fans, sabedores de que se trata…
+https://hipertextual.com/cine-television/tiene-dune-parte-3-escena-post-creditos/
+🗓️ 2026-12-18 • 🏷️ hipertextual.com
