@@ -8479,3 +8479,9 @@ https://www.muycomputer.com/2026/12/17/spotify-tiende-un-puente-entre-el-mp3-y-e
 Por fin se ha estrenado en cines Dune: Parte 3. La saga de Denis Villeneuve ha llegado a su tercera entrega, que adapta el segundo libro de la franquicia escrita por Frank Herbert: El Mesías de Dune. Pero los fans, sabedores de que se trata…
 https://hipertextual.com/cine-television/tiene-dune-parte-3-escena-post-creditos/
 🗓️ 2026-12-18 • 🏷️ hipertextual.com
+
+### 2026-12-18T22:38:46.373Z
+📰 Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido
+Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las normas de seguridad impuestas por sus creadores. Basta c…
+https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/
+🗓️ 2026-12-18 • 🏷️ hipertextual.com
