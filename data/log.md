@@ -7864,3 +7864,19 @@ https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artifi
 🗓️ 2026-12-16 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-18
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 Spotify tiende un puente entre el MP3 y el streaming
+Por muy extensos que sean los catálogos de los servicios de música en streaming, siempre hay grabaciones que se escapan de ellos. Versiones alternativas de nuestras canciones favoritas, conciertos, maquetas, discos descatalogados o incluso …
+https://www.muycomputer.com/2026/12/17/spotify-tiende-un-puente-entre-el-mp3-y-el-streaming/
+🗓️ 2026-12-17 • 🏷️ muycomputer.com
+
+---

@@ -8467,3 +8467,9 @@ https://www.eldiario.es/tecnologia/roban-documentos-identidad-fotografias-usuari
 Los rumores sobre la PlayStation 6 o PS6 llevan un par de años en circulación, alimentados por algún que otro comentario esporádico de Sony respecto de su desarrollo. La compañía japonesa se ha mantenido cauta respecto de revelar demasiado …
 https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/
 🗓️ 2026-12-17 • 🏷️ hipertextual.com
+
+### 2026-12-18T06:16:37.589Z
+📰 Spotify tiende un puente entre el MP3 y el streaming
+Por muy extensos que sean los catálogos de los servicios de música en streaming, siempre hay grabaciones que se escapan de ellos. Versiones alternativas de nuestras canciones favoritas, conciertos, maquetas, discos descatalogados o incluso …
+https://www.muycomputer.com/2026/12/17/spotify-tiende-un-puente-entre-el-mp3-y-el-streaming/
+🗓️ 2026-12-17 • 🏷️ muycomputer.com
