@@ -8491,3 +8491,9 @@ https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-se
 La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man of Tomorrow, la secuela de Superman que llegará en …
 https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/
 🗓️ 2026-12-18 • 🏷️ hipertextual.com
+
+### 2026-12-19T17:28:02.843Z
+📰 Opacidad y eufemismos para maquillar la ola de ciberataques: "La IA está exponiendo las vergüenzas de todos"
+Las notificaciones de brechas de datos se triplican en el último año, en parte por el uso de la IA, aunque los expertos avisan de que muchas se habrían evitado "arreglando cosas básicas"GLS denuncia un ciberataque que ha extraído direccione…
+https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html
+🗓️ 2026-12-19 • 🏷️ eldiario.es
