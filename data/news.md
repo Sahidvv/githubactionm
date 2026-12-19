@@ -8497,3 +8497,9 @@ https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela
 Las notificaciones de brechas de datos se triplican en el último año, en parte por el uso de la IA, aunque los expertos avisan de que muchas se habrían evitado "arreglando cosas básicas"GLS denuncia un ciberataque que ha extraído direccione…
 https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataques-ia-exponiendo-verguenzas_1_13743828.html
 🗓️ 2026-12-19 • 🏷️ eldiario.es
+
+### 2026-12-19T21:54:19.837Z
+📰 Las mejores series del año en Prime Video que quizás no recuerdas se estrenaron este año
+Prime Video tiene uno de los catálogos de mayor calidad del streaming. Y lo ha logrado, con un consecuente crecimiento en su oferta, además de reforzar la excelencia en sus títulos. El resultado fue que, durante el año 2026, la plataforma a…
+https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-video-que-quizas-no-recuerdas-se-estrenaron-este-ano/
+🗓️ 2026-12-19 • 🏷️ hipertextual.com
