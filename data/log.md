@@ -7880,3 +7880,19 @@ https://www.muycomputer.com/2026/12/17/spotify-tiende-un-puente-entre-el-mp3-y-e
 🗓️ 2026-12-17 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-19
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 David Corenswet cree que la secuela ‘Man of Tomorrow’ será mucho mejor que ‘Superman’: el motivo
+La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man of Tomorrow, la secuela de Superman que llegará en …
+https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/
+🗓️ 2026-12-18 • 🏷️ hipertextual.com
+
+---

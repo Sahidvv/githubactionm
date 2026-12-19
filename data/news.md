@@ -8485,3 +8485,9 @@ https://hipertextual.com/cine-television/tiene-dune-parte-3-escena-post-creditos
 Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las normas de seguridad impuestas por sus creadores. Basta c…
 https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/
 🗓️ 2026-12-18 • 🏷️ hipertextual.com
+
+### 2026-12-19T05:56:24.115Z
+📰 David Corenswet cree que la secuela ‘Man of Tomorrow’ será mucho mejor que ‘Superman’: el motivo
+La reciente salida de James Gunn y Peter Safran como conductores de DC Studios ha generado un manto de duda sobre el futuro del universo cinematográfico de la compañía. Es un hecho que Man of Tomorrow, la secuela de Superman que llegará en …
+https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela-mejor-que-superman/
+🗓️ 2026-12-18 • 🏷️ hipertextual.com
