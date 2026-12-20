@@ -8515,3 +8515,9 @@ https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-fi
 Cierras la tapa del portátil al terminar una reunión y, cuando vuelves a abrirla, te toca esperar a que el equipo recupere la sesión, pese a que todavía le queda bastante batería. O lo guardas al final de la jornada y, al día siguiente, des…
 https://www.muycomputer.com/2026/12/20/tu-portatil-con-windows-11-ya-puede-dormir-mas-tranquilo/
 🗓️ 2026-12-20 • 🏷️ muycomputer.com
+
+### 2026-12-20T22:08:46.709Z
+📰 Las mejores series del año en Netflix que quizás no recuerdas se estrenaron este año
+Con toda seguridad, 2026 se recordará como el año en que Netflix arriesgó todo. Después de todo, ha sido un año de consolidación financiera y expansión de formatos para Netflix. Lo que le permitió superar los 336 millones de suscriptores gl…
+https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-netflix-que-quizas-no-recuerdas-se-estrenaron-este-ano/
+🗓️ 2026-12-20 • 🏷️ hipertextual.com
