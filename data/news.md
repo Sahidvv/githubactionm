@@ -8509,3 +8509,9 @@ https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-vid
 La entidad es la encargada de impulsar la digitalización en España y gestionar los dominios de internet terminados en .esOpacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos” Red.es, en…
 https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html
 🗓️ 2026-12-19 • 🏷️ eldiario.es
+
+### 2026-12-20T17:37:03.415Z
+📰 Tu portátil con Windows 11 ya puede dormir más tranquilo
+Cierras la tapa del portátil al terminar una reunión y, cuando vuelves a abrirla, te toca esperar a que el equipo recupere la sesión, pese a que todavía le queda bastante batería. O lo guardas al final de la jornada y, al día siguiente, des…
+https://www.muycomputer.com/2026/12/20/tu-portatil-con-windows-11-ya-puede-dormir-mas-tranquilo/
+🗓️ 2026-12-20 • 🏷️ muycomputer.com
