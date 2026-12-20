@@ -7896,3 +7896,19 @@ https://hipertextual.com/cine-television/david-corenswet-man-of-tomorrow-secuela
 🗓️ 2026-12-18 • 🏷️ hipertextual.com
 
 ---
+## 2026-12-20
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales
+La entidad es la encargada de impulsar la digitalización en España y gestionar los dominios de internet terminados en .esOpacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos” Red.es, en…
+https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html
+🗓️ 2026-12-19 • 🏷️ eldiario.es
+
+---

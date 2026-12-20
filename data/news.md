@@ -8503,3 +8503,9 @@ https://www.eldiario.es/tecnologia/opacidad-eufemismos-maquillar-ola-ciberataque
 Prime Video tiene uno de los catálogos de mayor calidad del streaming. Y lo ha logrado, con un consecuente crecimiento en su oferta, además de reforzar la excelencia en sus títulos. El resultado fue que, durante el año 2026, la plataforma a…
 https://hipertextual.com/cine-television/las-mejores-series-del-ano-en-prime-video-que-quizas-no-recuerdas-se-estrenaron-este-ano/
 🗓️ 2026-12-19 • 🏷️ hipertextual.com
+
+### 2026-12-20T05:55:25.794Z
+📰 Red.es sufre un ciberataque, aunque asegura que no se ha detectado filtración de datos personales
+La entidad es la encargada de impulsar la digitalización en España y gestionar los dominios de internet terminados en .esOpacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos” Red.es, en…
+https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html
+🗓️ 2026-12-19 • 🏷️ eldiario.es
