@@ -7912,3 +7912,19 @@ https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-fi
 🗓️ 2026-12-19 • 🏷️ eldiario.es
 
 ---
+## 2026-12-21
+
+**English word:** *trade-off* — a balance between two desirable but incompatible features  
+_Eg:_ We chose speed over accuracy as a trade-off.
+
+**AI tip:** Guarda ejemplos buenos en un archivo y reutilízalos como *few-shots* para tareas similares.
+
+**Coding prompt:** Implementa un *debounce* y *throttle* puros en JavaScript.
+
+**Tech news:**
+📰 Los mejores contenidos de la semana en MuyComputer (DLIII)
+Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Premios MC 2026: estos son los ganadores. El cierre…
+https://www.muycomputer.com/2026/12/20/los-mejores-contenidos-de-la-semana-en-muycomputer-dliii/
+🗓️ 2026-12-20 • 🏷️ muycomputer.com
+
+---
