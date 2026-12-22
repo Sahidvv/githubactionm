@@ -7928,3 +7928,19 @@ https://www.muycomputer.com/2026/12/20/los-mejores-contenidos-de-la-semana-en-mu
 🗓️ 2026-12-20 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-22
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 Samsung quiere que deseemos nuestro próximo Galaxy. ¿Nos dará motivos?
+Hubo una época en la que la presentación de un nuevo smartphone era un acontecimiento capaz de despertar un enorme interés, incluso entre quienes habían renovado su teléfono hacía apenas unos meses. Samsung fue una de las grandes protagonis…
+https://www.muycomputer.com/2026/12/22/samsung-quiere-que-deseemos-nuestro-proximo-galaxy-nos-dara-motivos/
+🗓️ 2026-12-22 • 🏷️ muycomputer.com
+
+---
