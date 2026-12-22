@@ -8539,3 +8539,9 @@ https://hipertextual.com/mobile/baterias-samsung-galaxy-s27-pro-y-ultra-buenas-n
 Hubo una época en la que la presentación de un nuevo smartphone era un acontecimiento capaz de despertar un enorme interés, incluso entre quienes habían renovado su teléfono hacía apenas unos meses. Samsung fue una de las grandes protagonis…
 https://www.muycomputer.com/2026/12/22/samsung-quiere-que-deseemos-nuestro-proximo-galaxy-nos-dara-motivos/
 🗓️ 2026-12-22 • 🏷️ muycomputer.com
+
+### 2026-12-22T19:49:04.737Z
+📰 Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA
+Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los wearables con IA con el M…
+https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/
+🗓️ 2026-12-22 • 🏷️ hipertextual.com
