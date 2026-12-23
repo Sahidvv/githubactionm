@@ -7944,3 +7944,19 @@ https://www.muycomputer.com/2026/12/22/samsung-quiere-que-deseemos-nuestro-proxi
 🗓️ 2026-12-22 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-23
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 ¿Quién quiere tantos datos personales? La oleada de ciberataques provoca peligros aún desconocidos: “Vienen unos años de salvaje Oeste”
+Una mezcla de sistemas antiguos y la sofisticación de la IA ha creado un reto global de ciberseguridad con consecuencias imprevisibles
+https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html
+🗓️ 2026-12-23 • 🏷️ elpais.com
+
+---

@@ -8545,3 +8545,9 @@ https://www.muycomputer.com/2026/12/22/samsung-quiere-que-deseemos-nuestro-proxi
 Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los wearables con IA con el M…
 https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/
 🗓️ 2026-12-22 • 🏷️ hipertextual.com
+
+### 2026-12-23T06:54:36.532Z
+📰 ¿Quién quiere tantos datos personales? La oleada de ciberataques provoca peligros aún desconocidos: “Vienen unos años de salvaje Oeste”
+Una mezcla de sistemas antiguos y la sofisticación de la IA ha creado un reto global de ciberseguridad con consecuencias imprevisibles
+https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html
+🗓️ 2026-12-23 • 🏷️ elpais.com
