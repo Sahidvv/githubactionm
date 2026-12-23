@@ -8551,3 +8551,9 @@ https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4
 Una mezcla de sistemas antiguos y la sofisticación de la IA ha creado un reto global de ciberseguridad con consecuencias imprevisibles
 https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la-oleada-de-ciberataques-provoca-peligros-aun-desconocidos-vienen-unos-anos-de-salvaje-oeste.html
 🗓️ 2026-12-23 • 🏷️ elpais.com
+
+### 2026-12-23T19:28:21.264Z
+📰 Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos
+Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de I…
+https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/
+🗓️ 2026-12-23 • 🏷️ hipertextual.com
