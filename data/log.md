@@ -7960,3 +7960,19 @@ https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la
 🗓️ 2026-12-23 • 🏷️ elpais.com
 
 ---
+## 2026-12-24
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”
+El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York
+https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html
+🗓️ 2026-12-24 • 🏷️ elpais.com
+
+---

@@ -8557,3 +8557,9 @@ https://elpais.com/tecnologia/2026-12-23/quien-quiere-tantos-datos-personales-la
 Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control. Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para impedir que sus agentes de I…
 https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/
 🗓️ 2026-12-23 • 🏷️ hipertextual.com
+
+### 2026-12-24T07:04:29.786Z
+📰 Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”
+El experto madrileño acaba de ser nombrado director del nuevo Instituto para la Inteligencia Artificial de la Universidad de Nueva York
+https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html
+🗓️ 2026-12-24 • 🏷️ elpais.com
