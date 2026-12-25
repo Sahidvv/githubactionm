@@ -7976,3 +7976,19 @@ https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-ex
 🗓️ 2026-12-24 • 🏷️ elpais.com
 
 ---
+## 2026-12-25
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional
+El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las infraestructuras críticas
+https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html
+🗓️ 2026-12-25 • 🏷️ elpais.com
+
+---

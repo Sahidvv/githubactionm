@@ -8569,3 +8569,9 @@ https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-ex
 Un estudio en ‘Science’ con 13 modelos muestra que la inteligencia artificial abandona la recomendación más segura en el 82,6% de las conversaciones en cuanto el enfermo protesta. En los casos de urgencia, lo hicieron siempre
 https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html
 🗓️ 2026-12-24 • 🏷️ elpais.com
+
+### 2026-12-25T07:26:31.874Z
+📰 Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional
+El volumen y el tamaño de los ataques han puesto en alerta a empresas y gobiernos. El Ejecutivo federal deshabilitará algunas páginas durante las fiestas en pleno proceso legislativo para proteger las infraestructuras críticas
+https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html
+🗓️ 2026-12-25 • 🏷️ elpais.com
