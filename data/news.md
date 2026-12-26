@@ -8593,3 +8593,9 @@ https://www.muycomputer.com/2026/12/25/windows-11-en-2027-lo-que-veras-y-lo-que-
 ¿Quién nos iba a decir, allá por 2015, que al hablar del iPhone 20 Pro nos acordaríamos del Samsung Galaxy S6 edge? Si tuviste ocasión de probarlo, seguramente recordarás lo llamativo que resultaba ver cómo la imagen se extendía por ambos l…
 https://www.muycomputer.com/2026/12/26/te-acuerdas-de-las-pantallas-curvas-pues-ojo-al-iphone-20-pro/
 🗓️ 2026-12-26 • 🏷️ muycomputer.com
+
+### 2026-12-26T22:38:06.515Z
+📰 La ola de ciberataques desborda el "escudo digital" del Gobierno
+Solo un tercio de los 3.260 millones anunciados iba a ciberseguridad, los grandes contratos de ciberdefensa militar no se adjudicaron hasta diciembre de 2025 y la ley que debía reforzar la protección de las empresas ni siquiera llegó al Con…
+https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html
+🗓️ 2026-12-26 • 🏷️ eldiario.es
