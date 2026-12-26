@@ -8581,3 +8581,9 @@ https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-cibera
 Si en tu disco duro conviven varias versiones de tu currículum, quizá en algún momento cometiste la imprudencia de incluir la palabra «definitivo» en el nombre de una de ellas. Ignoro si es el caso de Khamosh Pathak, pero sí que, como cuent…
 https://www.muycomputer.com/2026/12/25/chatgpt-skydive-va-muy-rapido-te-da-tiempo-a-decirle-que-pare/
 🗓️ 2026-12-25 • 🏷️ muycomputer.com
+
+### 2026-12-26T06:59:47.303Z
+📰 Windows 11 en 2027: lo que verás y lo que notarás
+¿Cuánta memoria RAM tendrá tu PC dentro de un año? Si hace unos meses te planteaste ampliarla y, tras consultar los precios, decidiste que tampoco te corría tanta prisa, es bastante probable que la respuesta sea «la misma que tiene hoy». As…
+https://www.muycomputer.com/2026/12/25/windows-11-en-2027-lo-que-veras-y-lo-que-notaras/
+🗓️ 2026-12-25 • 🏷️ muycomputer.com

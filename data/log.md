@@ -7992,3 +7992,19 @@ https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-cibera
 🗓️ 2026-12-25 • 🏷️ elpais.com
 
 ---
+## 2026-12-26
+
+**English word:** *trade-off* — a balance between two desirable but incompatible features  
+_Eg:_ We chose speed over accuracy as a trade-off.
+
+**AI tip:** Guarda ejemplos buenos en un archivo y reutilízalos como *few-shots* para tareas similares.
+
+**Coding prompt:** Implementa un *debounce* y *throttle* puros en JavaScript.
+
+**Tech news:**
+📰 Windows 11 en 2027: lo que verás y lo que notarás
+¿Cuánta memoria RAM tendrá tu PC dentro de un año? Si hace unos meses te planteaste ampliarla y, tras consultar los precios, decidiste que tampoco te corría tanta prisa, es bastante probable que la respuesta sea «la misma que tiene hoy». As…
+https://www.muycomputer.com/2026/12/25/windows-11-en-2027-lo-que-veras-y-lo-que-notaras/
+🗓️ 2026-12-25 • 🏷️ muycomputer.com
+
+---
