@@ -8587,3 +8587,9 @@ https://www.muycomputer.com/2026/12/25/chatgpt-skydive-va-muy-rapido-te-da-tiemp
 ¿Cuánta memoria RAM tendrá tu PC dentro de un año? Si hace unos meses te planteaste ampliarla y, tras consultar los precios, decidiste que tampoco te corría tanta prisa, es bastante probable que la respuesta sea «la misma que tiene hoy». As…
 https://www.muycomputer.com/2026/12/25/windows-11-en-2027-lo-que-veras-y-lo-que-notaras/
 🗓️ 2026-12-25 • 🏷️ muycomputer.com
+
+### 2026-12-26T17:55:33.604Z
+📰 ¿Te acuerdas de las pantallas curvas? Pues ojo al iPhone 20 Pro
+¿Quién nos iba a decir, allá por 2015, que al hablar del iPhone 20 Pro nos acordaríamos del Samsung Galaxy S6 edge? Si tuviste ocasión de probarlo, seguramente recordarás lo llamativo que resultaba ver cómo la imagen se extendía por ambos l…
+https://www.muycomputer.com/2026/12/26/te-acuerdas-de-las-pantallas-curvas-pues-ojo-al-iphone-20-pro/
+🗓️ 2026-12-26 • 🏷️ muycomputer.com
