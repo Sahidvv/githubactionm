@@ -8611,3 +8611,9 @@ https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ah
 De todas las cosas que esperaba encontrarme al abrir el apartado «Acerca de este Mac» de macOS 27, reconozco que «Raspberry Pi 5» no figuraba en la lista. Y mira que, a estas alturas, ya debería estar curado de espanto con las cosas que se …
 https://www.muycomputer.com/2026/12/27/adios-al-hackintosh-la-raspberry-pi-5-dice-que-no/
 🗓️ 2026-12-27 • 🏷️ muycomputer.com
+
+### 2026-12-27T22:46:45.663Z
+📰 Los mejores contenidos de la semana en MuyComputer (DLIV)
+Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Qué fuente de alimentación elegir: guía actualizada…
+https://www.muycomputer.com/2026/12/27/los-mejores-contenidos-de-la-semana-en-muycomputer-dliv/
+🗓️ 2026-12-27 • 🏷️ muycomputer.com
