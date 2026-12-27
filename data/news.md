@@ -8605,3 +8605,9 @@ https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobi
 La académica australiana, un referente en el análisis del impacto social de esta tecnología, teme sus efectos “en la construcción del yo y del mundo social”
 https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html
 🗓️ 2026-12-27 • 🏷️ elpais.com
+
+### 2026-12-27T18:21:25.499Z
+📰 ¿Adiós al Hackintosh? La Raspberry Pi 5 dice que no
+De todas las cosas que esperaba encontrarme al abrir el apartado «Acerca de este Mac» de macOS 27, reconozco que «Raspberry Pi 5» no figuraba en la lista. Y mira que, a estas alturas, ya debería estar curado de espanto con las cosas que se …
+https://www.muycomputer.com/2026/12/27/adios-al-hackintosh-la-raspberry-pi-5-dice-que-no/
+🗓️ 2026-12-27 • 🏷️ muycomputer.com
