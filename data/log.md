@@ -8008,3 +8008,19 @@ https://www.muycomputer.com/2026/12/25/windows-11-en-2027-lo-que-veras-y-lo-que-
 🗓️ 2026-12-25 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-27
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”
+La académica australiana, un referente en el análisis del impacto social de esta tecnología, teme sus efectos “en la construcción del yo y del mundo social”
+https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html
+🗓️ 2026-12-27 • 🏷️ elpais.com
+
+---

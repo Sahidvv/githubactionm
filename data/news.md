@@ -8599,3 +8599,9 @@ https://www.muycomputer.com/2026/12/26/te-acuerdas-de-las-pantallas-curvas-pues-
 Solo un tercio de los 3.260 millones anunciados iba a ciberseguridad, los grandes contratos de ciberdefensa militar no se adjudicaron hasta diciembre de 2025 y la ley que debía reforzar la protección de las empresas ni siquiera llegó al Con…
 https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html
 🗓️ 2026-12-26 • 🏷️ eldiario.es
+
+### 2026-12-27T06:52:59.937Z
+📰 Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”
+La académica australiana, un referente en el análisis del impacto social de esta tecnología, teme sus efectos “en la construcción del yo y del mundo social”
+https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html
+🗓️ 2026-12-27 • 🏷️ elpais.com
