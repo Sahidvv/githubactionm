@@ -8024,3 +8024,19 @@ https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ah
 🗓️ 2026-12-27 • 🏷️ elpais.com
 
 ---
+## 2026-12-28
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 Ciberseguridad en 2027: la IA seguirá reescribiendo las reglas
+Los investigadores de Gen Threat Labs han publicado sus previsiones para el segmento de la Ciberseguridad en 2027. Y no son muy distintas de las que avanzábamos hace justamente un año: la IA seguirá siendo un desafío enorme y más allá, ya q…
+https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-reescribiendo-las-reglas
+🗓️ 2026-12-28 • 🏷️ muycomputerpro.com
+
+---

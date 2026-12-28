@@ -8617,3 +8617,9 @@ https://www.muycomputer.com/2026/12/27/adios-al-hackintosh-la-raspberry-pi-5-dic
 Cerramos domingo con el recopilatorio de los mejores contenidos que hemos publicado en MC a lo largo de la semana y que puedes revisar de un vistazo en esta selección con lo más relevante: Qué fuente de alimentación elegir: guía actualizada…
 https://www.muycomputer.com/2026/12/27/los-mejores-contenidos-de-la-semana-en-muycomputer-dliv/
 🗓️ 2026-12-27 • 🏷️ muycomputer.com
+
+### 2026-12-28T07:46:53.735Z
+📰 Ciberseguridad en 2027: la IA seguirá reescribiendo las reglas
+Los investigadores de Gen Threat Labs han publicado sus previsiones para el segmento de la Ciberseguridad en 2027. Y no son muy distintas de las que avanzábamos hace justamente un año: la IA seguirá siendo un desafío enorme y más allá, ya q…
+https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-reescribiendo-las-reglas
+🗓️ 2026-12-28 • 🏷️ muycomputerpro.com
