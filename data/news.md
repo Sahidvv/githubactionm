@@ -8623,3 +8623,9 @@ https://www.muycomputer.com/2026/12/27/los-mejores-contenidos-de-la-semana-en-mu
 Los investigadores de Gen Threat Labs han publicado sus previsiones para el segmento de la Ciberseguridad en 2027. Y no son muy distintas de las que avanzábamos hace justamente un año: la IA seguirá siendo un desafío enorme y más allá, ya q…
 https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-reescribiendo-las-reglas
 🗓️ 2026-12-28 • 🏷️ muycomputerpro.com
+
+### 2026-12-28T23:12:30.262Z
+📰 &#8216;Avengers: Secret Wars&#8217; será algo «totalmente inesperado», promete su director
+ATENCIÓN: Este artículo incluye spoilers de Avengers: Doomsday y potenciales adelantos de Secret Wars. Continúa leyendo bajo tu propia discreción. Avengers: Doomsday ha recaudado más de 1.500 millones de dólares en todo el mundo desde que s…
+https://hipertextual.com/cine-television/avengers-secret-wars-sera-algo-totalmente-inesperado-joe-russo/
+🗓️ 2026-12-28 • 🏷️ hipertextual.com
