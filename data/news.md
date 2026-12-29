@@ -8629,3 +8629,9 @@ https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-r
 ATENCIÓN: Este artículo incluye spoilers de Avengers: Doomsday y potenciales adelantos de Secret Wars. Continúa leyendo bajo tu propia discreción. Avengers: Doomsday ha recaudado más de 1.500 millones de dólares en todo el mundo desde que s…
 https://hipertextual.com/cine-television/avengers-secret-wars-sera-algo-totalmente-inesperado-joe-russo/
 🗓️ 2026-12-28 • 🏷️ hipertextual.com
+
+### 2026-12-29T07:54:31.108Z
+📰 Samsung podría recuperar el S Pen justo donde más sentido tiene
+Si os diera a elegir entre un móvil y una tableta para hacer un boceto, tomar apuntes o escribir unas anotaciones al margen de un documento, ¿con cuál os quedaríais? Es una de esas preguntas cuya respuesta me parecía de lo más evidente hast…
+https://www.muycomputer.com/2026/12/29/samsung-podria-recuperar-el-s-pen-justo-donde-mas-sentido-tiene/
+🗓️ 2026-12-29 • 🏷️ muycomputer.com

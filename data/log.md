@@ -8040,3 +8040,19 @@ https://www.muycomputerpro.com/2026/12/28/ciberseguridad-en-2027-la-ia-seguira-r
 🗓️ 2026-12-28 • 🏷️ muycomputerpro.com
 
 ---
+## 2026-12-29
+
+**English word:** *resilient* — able to recover quickly from difficulties  
+_Eg:_ The system is resilient to network failures.
+
+**AI tip:** Evalúa tus prompts con casos reales y mide precisión, cobertura y tiempo.
+
+**Coding prompt:** Escribe tests para una función `sum` usando solo `assert` nativo.
+
+**Tech news:**
+📰 Samsung podría recuperar el S Pen justo donde más sentido tiene
+Si os diera a elegir entre un móvil y una tableta para hacer un boceto, tomar apuntes o escribir unas anotaciones al margen de un documento, ¿con cuál os quedaríais? Es una de esas preguntas cuya respuesta me parecía de lo más evidente hast…
+https://www.muycomputer.com/2026/12/29/samsung-podria-recuperar-el-s-pen-justo-donde-mas-sentido-tiene/
+🗓️ 2026-12-29 • 🏷️ muycomputer.com
+
+---
