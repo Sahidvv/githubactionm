@@ -8635,3 +8635,9 @@ https://hipertextual.com/cine-television/avengers-secret-wars-sera-algo-totalmen
 Si os diera a elegir entre un móvil y una tableta para hacer un boceto, tomar apuntes o escribir unas anotaciones al margen de un documento, ¿con cuál os quedaríais? Es una de esas preguntas cuya respuesta me parecía de lo más evidente hast…
 https://www.muycomputer.com/2026/12/29/samsung-podria-recuperar-el-s-pen-justo-donde-mas-sentido-tiene/
 🗓️ 2026-12-29 • 🏷️ muycomputer.com
+
+### 2026-12-29T20:38:12.375Z
+📰 Pronto podrás chatear con Gemini desde el móvil sin tener internet
+Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque Android Authority la enc…
+https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/
+🗓️ 2026-12-29 • 🏷️ hipertextual.com
