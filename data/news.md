@@ -8641,3 +8641,9 @@ https://www.muycomputer.com/2026/12/29/samsung-podria-recuperar-el-s-pen-justo-d
 Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet. Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque Android Authority la enc…
 https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/
 🗓️ 2026-12-29 • 🏷️ hipertextual.com
+
+### 2026-12-30T07:39:34.685Z
+📰 Android seguirá abierto, pero vuelva usted mañana
+Si alguien que dice llamar de vuestro banco os pide que instaléis a toda prisa una aplicación en vuestro móvil Android para evitar que os vacíen la cuenta, lo suyo es colgar. Si no lo hacéis, que el teléfono os obligue a esperar 24 horas an…
+https://www.muycomputer.com/2026/12/30/android-seguira-abierto-pero-vuelva-usted-manana/
+🗓️ 2026-12-30 • 🏷️ muycomputer.com

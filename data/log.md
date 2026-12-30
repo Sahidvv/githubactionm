@@ -8056,3 +8056,19 @@ https://www.muycomputer.com/2026/12/29/samsung-podria-recuperar-el-s-pen-justo-d
 🗓️ 2026-12-29 • 🏷️ muycomputer.com
 
 ---
+## 2026-12-30
+
+**English word:** *leverage* — use something to maximum advantage  
+_Eg:_ I leveraged past code to ship faster.
+
+**AI tip:** Empieza tus prompts con el **objetivo**, luego los **datos** y finalmente las **restricciones**.
+
+**Coding prompt:** Escribe una función que aplane arrays anidados arbitrariamente.
+
+**Tech news:**
+📰 Android seguirá abierto, pero vuelva usted mañana
+Si alguien que dice llamar de vuestro banco os pide que instaléis a toda prisa una aplicación en vuestro móvil Android para evitar que os vacíen la cuenta, lo suyo es colgar. Si no lo hacéis, que el teléfono os obligue a esperar 24 horas an…
+https://www.muycomputer.com/2026/12/30/android-seguira-abierto-pero-vuelva-usted-manana/
+🗓️ 2026-12-30 • 🏷️ muycomputer.com
+
+---
