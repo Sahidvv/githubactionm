@@ -8647,3 +8647,9 @@ https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemin
 Si alguien que dice llamar de vuestro banco os pide que instaléis a toda prisa una aplicación en vuestro móvil Android para evitar que os vacíen la cuenta, lo suyo es colgar. Si no lo hacéis, que el teléfono os obligue a esperar 24 horas an…
 https://www.muycomputer.com/2026/12/30/android-seguira-abierto-pero-vuelva-usted-manana/
 🗓️ 2026-12-30 • 🏷️ muycomputer.com
+
+### 2026-12-31T07:43:38.131Z
+📰 Google despide a Camera Coach por falta de alumnos
+Hay profesores que se desesperan porque sus alumnos no prestan atención, pero lo de Camera Coach ha ido un paso más allá: Google ha decidido cerrar directamente la academia. La función, presentada en 2025 como uno de los atractivos fotográf…
+https://www.muycomputer.com/2026/12/31/google-despide-a-camera-coach-por-falta-de-alumnos/
+🗓️ 2026-12-31 • 🏷️ muycomputer.com
