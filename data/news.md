@@ -8653,3 +8653,9 @@ https://www.muycomputer.com/2026/12/30/android-seguira-abierto-pero-vuelva-usted
 Hay profesores que se desesperan porque sus alumnos no prestan atención, pero lo de Camera Coach ha ido un paso más allá: Google ha decidido cerrar directamente la academia. La función, presentada en 2025 como uno de los atractivos fotográf…
 https://www.muycomputer.com/2026/12/31/google-despide-a-camera-coach-por-falta-de-alumnos/
 🗓️ 2026-12-31 • 🏷️ muycomputer.com
+
+### 2026-12-31T20:25:29.790Z
+📰 Android se protege hoy de los ataques del mañana
+Los ordenadores cuánticos todavía no pueden descifrar de forma generalizada las comunicaciones protegidas con los sistemas actuales, pero eso no significa que podamos dejar el problema para cuando lleguen. Un atacante puede capturar hoy dat…
+https://www.muycomputer.com/2026/12/31/android-se-protege-hoy-de-los-ataques-del-manana/
+🗓️ 2026-12-31 • 🏷️ muycomputer.com
