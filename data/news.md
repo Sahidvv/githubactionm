@@ -8659,3 +8659,9 @@ https://www.muycomputer.com/2026/12/31/google-despide-a-camera-coach-por-falta-d
 Los ordenadores cuánticos todavía no pueden descifrar de forma generalizada las comunicaciones protegidas con los sistemas actuales, pero eso no significa que podamos dejar el problema para cuando lleguen. Un atacante puede capturar hoy dat…
 https://www.muycomputer.com/2026/12/31/android-se-protege-hoy-de-los-ataques-del-manana/
 🗓️ 2026-12-31 • 🏷️ muycomputer.com
+
+### 2027-01-01T07:53:49.226Z
+📰 Feliz Año 2027 con nuestros mejores deseos
+Seguramente todavía estés descansando de una larga noche de fiesta, pero los redactores que trabajamos habitualmente en MuyComputer y por extensión toda la gran familia de TPNET, no queríamos pasar la oportunidad de desearte Feliz Año 2027 …
+https://www.muycomputer.com/2027/01/01/feliz-ano-2027-con-nuestros-mejores-deseos/
+🗓️ 2027-01-01 • 🏷️ muycomputer.com

@@ -8088,3 +8088,19 @@ https://www.muycomputer.com/2026/12/31/google-despide-a-camera-coach-por-falta-d
 🗓️ 2026-12-31 • 🏷️ muycomputer.com
 
 ---
+## 2027-01-01
+
+**English word:** *scalable* — able to grow without losing performance  
+_Eg:_ We designed a scalable API from day one.
+
+**AI tip:** Divide tareas grandes en pasos y valida cada salida antes de seguir (*chain-of-thought externo*).
+
+**Coding prompt:** Crea una mini API REST con Node que exponga `/health` y `/time`.
+
+**Tech news:**
+📰 Feliz Año 2027 con nuestros mejores deseos
+Seguramente todavía estés descansando de una larga noche de fiesta, pero los redactores que trabajamos habitualmente en MuyComputer y por extensión toda la gran familia de TPNET, no queríamos pasar la oportunidad de desearte Feliz Año 2027 …
+https://www.muycomputer.com/2027/01/01/feliz-ano-2027-con-nuestros-mejores-deseos/
+🗓️ 2027-01-01 • 🏷️ muycomputer.com
+
+---
