@@ -8665,3 +8665,9 @@ https://www.muycomputer.com/2026/12/31/android-se-protege-hoy-de-los-ataques-del
 Seguramente todavía estés descansando de una larga noche de fiesta, pero los redactores que trabajamos habitualmente en MuyComputer y por extensión toda la gran familia de TPNET, no queríamos pasar la oportunidad de desearte Feliz Año 2027 …
 https://www.muycomputer.com/2027/01/01/feliz-ano-2027-con-nuestros-mejores-deseos/
 🗓️ 2027-01-01 • 🏷️ muycomputer.com
+
+### 2027-01-01T20:40:51.066Z
+📰 Chrome abre la puerta a los rivales de Gemini
+Hace casi tres años, Google encontró un lugar privilegiado para Gemini en Chrome: la barra de direcciones. Como ya contamos en 2024, bastaba con escribir una arroba para llamar al asistente sin buscar su página web. Ahora parece que va a to…
+https://www.muycomputer.com/2027/01/01/chrome-abre-la-puerta-a-los-rivales-de-gemini/
+🗓️ 2027-01-01 • 🏷️ muycomputer.com
