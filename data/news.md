@@ -8671,3 +8671,9 @@ https://www.muycomputer.com/2027/01/01/feliz-ano-2027-con-nuestros-mejores-deseo
 Hace casi tres años, Google encontró un lugar privilegiado para Gemini en Chrome: la barra de direcciones. Como ya contamos en 2024, bastaba con escribir una arroba para llamar al asistente sin buscar su página web. Ahora parece que va a to…
 https://www.muycomputer.com/2027/01/01/chrome-abre-la-puerta-a-los-rivales-de-gemini/
 🗓️ 2027-01-01 • 🏷️ muycomputer.com
+
+### 2027-01-02T07:32:33.754Z
+📰 Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027
+La lista está ampliamente dominada por todo lo relacionado con la inteligencia artificial
+https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html
+🗓️ 2027-01-02 • 🏷️ elpais.com

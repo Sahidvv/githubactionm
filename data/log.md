@@ -8104,3 +8104,19 @@ https://www.muycomputer.com/2027/01/01/feliz-ano-2027-con-nuestros-mejores-deseo
 🗓️ 2027-01-01 • 🏷️ muycomputer.com
 
 ---
+## 2027-01-02
+
+**English word:** *insight* — an accurate and deep understanding  
+_Eg:_ User interviews gave us key insights.
+
+**AI tip:** Usa *schemas* JSON para obtener respuestas estructuradas y fáciles de parsear.
+
+**Coding prompt:** Convierte texto a *slug* cuidando acentos y caracteres especiales.
+
+**Tech news:**
+📰 Lo más leído en Tecnología en 2026 y qué desastres podría traer el 2027
+La lista está ampliamente dominada por todo lo relacionado con la inteligencia artificial
+https://elpais.com/tecnologia/2027-01-02/lo-mas-leido-en-tecnologia-en-2026-y-que-desastres-podria-traer-el-2027.html
+🗓️ 2027-01-02 • 🏷️ elpais.com
+
+---
